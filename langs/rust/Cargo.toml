@@ -1,0 +1,11 @@
+[package]
+name = "chimera-rust"
+version = "1.0.0"
+edition = "2021"
+
+[[bin]]
+name = "chimera-rust"
+path = "main.rs"
+
+[profile.release]
+opt-level = 2

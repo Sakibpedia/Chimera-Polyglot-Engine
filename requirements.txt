@@ -1,0 +1,4 @@
+# CHIMERA's CLI itself uses only the Python standard library.
+# These are optional developer tools:
+pyinstaller>=6.0        # build chimera.exe
+pytest>=8.0             # run tests
