@@ -25,7 +25,7 @@ a self-contained Windows `chimera.exe`.
 | Executable | `bin/chimera.exe` (PyInstaller one-file, sources bundled) |
 | Docs & media | `docs/`, `assets/` (logo, architecture diagram, screenshot, demo GIF + MP4) |
 | Tests | `tests/test_chimera.py` + `python -m chimera verify` |
-| CI | `.github/workflows/ci.yml` |
+| CI | `ci.yml.example` (copy to `.github/workflows/ci.yml`) |
 
 ### The 37 languages
 
